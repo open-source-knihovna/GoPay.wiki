@@ -20,3 +20,6 @@ V detailu účtu můžete sledovat zůstek na vašem účtu, informace o přepos
 * Platba přes Bitcoin (online)
 
 ![](https://www.koha.cz/images/go_pay/gopay_administrace_nastaveni_obchodu.png)
+
+
+Zpět na [rozcestník](https://github.com/open-source-knihovna/GoPay/wiki)
