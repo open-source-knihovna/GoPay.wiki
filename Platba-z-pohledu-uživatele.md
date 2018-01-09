@@ -16,7 +16,7 @@ Následně je uživatel vyzván k zadání platebních údajů. Zde je zobrazen�
 
 ![Platebni udaje](https://www.koha.cz/images/go_pay/GoPay_udaje_o_karte.png)
 
-Po kliknutí dojde k přesměrování na 3D Secure sevre, pokud jej karta podporuje. V případě jiných platebních metod většinou dojde k přesměrování na rozhraní dané služby, kde dojde k dokočení platby.
-V případě, že vše proběhne bez chyb, je platba potvzena a projeví se okamžitě v knihovním systému jako uhrazená. Jen pro upřesnění, vždy dojde k uhrazení všech položek, které nejsou uhrazeny. Uživatel nemá možnost vybírat, které položky chce uhradit. 
+Po kliknutí dojde k přesměrování na 3D Secure server, pokud jej karta podporuje. U jiných platebních metod většinou dojde k přesměrování na rozhraní dané služby, kde je umožněno dokočení platby.
+V případě, že vše proběhne bez chyb, je platba potvrzena a projeví se okamžitě v knihovním systému jako uhrazená. Jen pro upřesnění, do platby jsou vždy zahrnuty všechny dosud neuhrazené položky. Uživatel nemá možnost vybírat, které položky chce uhradit. 
 
 Zpět na [rozcestník](https://github.com/open-source-knihovna/GoPay/wiki)
