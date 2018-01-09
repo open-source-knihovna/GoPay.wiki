@@ -21,5 +21,11 @@ V detailu účtu můžete sledovat zůstek na vašem účtu, informace o přepos
 
 ![](https://www.koha.cz/images/go_pay/gopay_administrace_nastaveni_obchodu.png)
 
+## Historie a detaily transakcí
+V této sekci můžete sledovat všechny transakce, včetně částek a způsobů platby. Výpis je možné stáhnout jako podklad pro účetnictví.
+![seznam transakci](https://www.koha.cz/images/go_pay/gopay_administrace_ucet.png)
+
+Ještě podrobnější informace můžete získat po kliknutí na detail jednotlivých pohybů.
+![](https://www.koha.cz/images/go_pay/gopay_administrace_nastaveni_obchodu.png)
 
 Zpět na [rozcestník](https://github.com/open-source-knihovna/GoPay/wiki)
