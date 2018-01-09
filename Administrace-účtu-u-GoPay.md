@@ -26,6 +26,6 @@ V této sekci můžete sledovat všechny transakce, včetně částek a způsob�
 ![seznam transakci](https://www.koha.cz/images/go_pay/gopay_administrace_ucet.png)
 
 Ještě podrobnější informace můžete získat po kliknutí na detail jednotlivých pohybů.
-![](https://www.koha.cz/images/go_pay/gopay_administrace_detail_transakce.pngg)
+![](https://www.koha.cz/images/go_pay/gopay_administrace_detail_transakce.png)
 
 Zpět na [rozcestník](https://github.com/open-source-knihovna/GoPay/wiki)
