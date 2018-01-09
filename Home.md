@@ -10,3 +10,5 @@ Zásuvný modul 'GoPay' implementuje možnost platit uživatelům knihovny popla
 
 # Rozcestník dokumentace
 * [Instalace](https://github.com/open-source-knihovna/GoPay/wiki/Instalace-z%C3%A1suvn%C3%A9ho-modulu)
+* [Administrace účtu GoPay](https://github.com/open-source-knihovna/GoPay/wiki/Administrace-%C3%BA%C4%8Dtu-u-GoPay)
+* [Platba z pohledu uživatele](https://github.com/open-source-knihovna/GoPay/wiki/Administrace-%C3%BA%C4%8Dtu-u-GoPay)
