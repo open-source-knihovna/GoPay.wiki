@@ -1,16 +1,19 @@
 ## Výběr platební metody
 
 Prvník krokem je výběr platební metody. Můžete si předem nadefinovat je ty, které chcete skutečně nabízet. Ideální je volit například kartu, plus přímý převod z účtu.
+
 ![Platebni metody](https://www.koha.cz/images/go_pay/GoPay_platebni_metoda.png)
 
 ## Shrnutí objednávky
 
 Po kliknutí na tlačítko "Objednávka" se zobrazí shrnutí, kde jsou zobrazeny jednotlivé položky, za které uživatel platí a celková nezaokroulená částka. Před platnou dojde k zaokrouhlení na celé koruny.
+
 ![Shrnuti objednavky](https://www.koha.cz/images/go_pay/GoPay_objednavka.png)
 
 ## Zadání platebních údajů
 
 Následně je uživatel vyzván k zadání platebních údajů. Zde je zobrazený příklad pro platební kartu. Uživatel si může jednou zadnou kartu uložit a při příštích platbách opisuje jen bezpečnostní CVC kód.
+
 ![Platebni udaje](https://www.koha.cz/images/go_pay/GoPay_udaje_o_karte.png)
 
 Po kliknutí dojde k přesměrování na 3D Secure sevre, pokud jej karta podporuje. V případě jiných platebních metod většinou dojde k přesměrování na rozhraní dané služby, kde dojde k dokočení platby.
