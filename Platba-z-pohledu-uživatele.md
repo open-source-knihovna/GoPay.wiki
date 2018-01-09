@@ -1,6 +1,6 @@
 ## Výběr platební metody
 
-Prvník krokem je výběr platební metody. Můžete si předem nadefinovat je ty, které chcete skutečně nabízet. Ideální je volit "rychlé metody". Mezi ně patří platba kartou nebo rychlý převod z účtu.
+Prvník krokem je výběr platební metody. Můžete si předem nadefinovat jen ty, které chcete skutečně nabízet. Ideální je volit "rychlé metody". Mezi ně patří platba kartou nebo rychlý převod z účtu.
 
 ![Platebni metody](https://www.koha.cz/images/go_pay/GoPay_platebni_metoda.png)
 
