@@ -6,7 +6,7 @@ Prvník krokem je výběr platební metody. Můžete si předem nadefinovat jen 
 
 ## Shrnutí objednávky
 
-Po kliknutí na tlačítko "Objednávka" se zobrazí shrnutí, kde jsou zobrazeny jednotlivé položky, za které uživatel platí a celková nezaokroulená částka. Před platnou dojde k zaokrouhlení na celé koruny.
+Po kliknutí na tlačítko "Objednávka" se zobrazí shrnutí, kde jsou zobrazeny jednotlivé položky, za které uživatel platí a celková nezaokroulená částka. Před platbou dojde k zaokrouhlení na celé koruny.
 
 ![Shrnuti objednavky](https://www.koha.cz/images/go_pay/GoPay_objednavka.png)
 
