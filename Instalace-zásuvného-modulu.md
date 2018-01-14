@@ -2,6 +2,8 @@
 
 Institut zásuvných modulů umožňuje rozšiřovat vlastnosti knihovního systému Koha dle specifických požadavků konkrétní knihovny. Zásuvný modul se instaluje prostřednictvím balíčku KPZ (Koha Plugin Zip), který obsahuje všechny potřebné soubory pro správné fungování modulu.
 
+**U tohoto zásuvného modulu je nutné stáhnout ze stejného místa ještě pay_api.zip a jeho obsah zkopírovat do adresáře ../koha/svc.**
+
 Pro využití zásuvných modulů je nutné, aby správce systému tuto možnost povolil v nastavení.
 
 Nejprve je zapotřebí provést několik změn ve vaší instalaci Kohy:
