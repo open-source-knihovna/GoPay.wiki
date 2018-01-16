@@ -6,7 +6,7 @@ Zásuvný modul vytvořila společnost R-Bit Technology, s. r. o. ve spolupráci
 
 # Úvod
 
-Zásuvný modul 'GoPay' implementuje možnost platit uživatelům knihovny poplatky on-line přes českou [platební bránu GoPay](https://www.gopay.com). Platba může být iniciována jak z OPACu Kohy, tak i z téměř libovolného jiné systému (VuFind, Centrální portál knihove atp.). Pokud je platba úspěšná dojde k okamžité úhradě všech dlužných poplatků v systému. Součástí modulu je jednoduchá konfigurace, kde se vyplňují identifikační údaje pro bránu.
+Zásuvný modul 'GoPay' umožňuje uživatelům knihovny platit poplatky on-line přes českou [platební bránu GoPay](https://www.gopay.com). Platba může být iniciována jak z OPACu Kohy, tak i z téměř libovolného jiného systému (VuFind, Centrální portál knihoven, atp.). Pokud je platba úspěšná, dojde k okamžité úhradě všech dlužných poplatků v systému. Součástí modulu je jednoduchá konfigurace, kde se vyplňují identifikační údaje pro bránu.
 
 # Rozcestník dokumentace
 * [Instalace](https://github.com/open-source-knihovna/GoPay/wiki/Instalace-z%C3%A1suvn%C3%A9ho-modulu)
