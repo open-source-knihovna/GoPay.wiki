@@ -16,11 +16,11 @@ Příklad kódu, který integruje tlačítko pro zaplacení. Ideální je umíst
     $userid = "TEST";
     $password = "*****";
     $patron = "1";
-    $returnUrl = "http://URL_vaseho_vufindu";
+    $returnUrl = "https://URL_vaseho_vufindu";
     $secretKey = "tajny_klic";
     $hmac = hash_hmac('sha256', "$userid|$password|$patron|$returnUrl", $secretKey);
   ?>
-  <form method="post" action="http://URL_vasi_kohy/cgi-bin/koha/svc/pay_api">
+  <form method="post" action="https://URL_vasi_kohy/cgi-bin/koha/svc/pay_api">
     <input type="hidden" name="userid" value="<?= $userid ?>">
     <input type="hidden" name="password" value="<?= $password ?>">
     <input type="hidden" name="patron" value="<?= $patron ?>">
