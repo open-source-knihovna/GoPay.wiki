@@ -1,11 +1,11 @@
 ## Popis nutných parametrů
 Aby došlo k autorizaci požadavku a přesměrování na platební bránu je nutné vyplnit parametry:
 
-* userid
-* password
-* patron
-* returnUrl
-* secretKey
+* _userid_ - uživatelské jméno existujícího účtu v systému Koha
+* _password_ - odpovídající heslo účtu v systému Koha
+* _secretKey_ - klíč přidělený v konfiguraci platebního modulu
+* _patron_ - systémový identifikátor čtenáře
+* _returnUrl_ - návratové URL (sem bude prohlížeč přesměrován po dokončení platby)
 
 Příklad kódu, který integruje tlačítko pro zaplacení.
 
