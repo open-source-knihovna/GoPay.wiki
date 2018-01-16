@@ -24,7 +24,7 @@ V případě, že autorizace platby proběhne na straně vydavatele úspěšně,
 ![Potvrzeni uspesnosti platby](https://www.koha.cz/images/go_pay/gopay_uspech.png)
 
 ## Chyba při platbě
-V případě, že autorizace neproběhne úspěšně budezobrazeno okno upozorňující na chybu.
+V případě, že autorizace neproběhne úspěšně, bude zobrazeno okno upozorňující na chybu.
 
 ![Chyba pri platve](https://www.koha.cz/images/go_pay/gopay_chyba.png)
 
