@@ -1,3 +1,12 @@
+## Popis nutných parametrů
+Aby došlo k autorizaci požadavku a přesměrování na platební bránu je nutné vyplnit parametry:
+
+* userid
+* password
+* patron
+* returnUrl
+* secretKey
+
 Příklad kódu, který integruje tlačítko pro zaplacení.
 
 ```html
