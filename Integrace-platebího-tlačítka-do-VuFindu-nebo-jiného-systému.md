@@ -7,7 +7,7 @@ Aby došlo k autorizaci požadavku a přesměrování na platební bránu je nut
 * _patron_ - systémový identifikátor čtenáře
 * _returnUrl_ - návratové URL (sem bude prohlížeč přesměrován po dokončení platby)
 
-Příklad kódu, který integruje tlačítko pro zaplacení.
+Příklad kódu, který integruje tlačítko pro zaplacení. Ideální je umístit jej do konta uživatele na stránku se seznamem plateb.
 
 ```html
 <html>
