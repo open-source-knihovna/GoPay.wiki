@@ -16,7 +16,7 @@ Příklad kódu, který integruje tlačítko pro zaplacení. Ideální je umíst
     $userid = "TEST";
     $password = "*****";
     $patron = "1";
-    $returnUrl = "http://URL_vaseho_vufindu/test/gopay";
+    $returnUrl = "http://URL_vaseho_vufindu";
     $secretKey = "tajny_klic";
     $hmac = hash_hmac('sha256', "$userid|$password|$patron|$returnUrl", $secretKey);
   ?>
