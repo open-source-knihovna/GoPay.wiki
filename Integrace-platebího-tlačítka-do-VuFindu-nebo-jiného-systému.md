@@ -1,0 +1,24 @@
+Příklad kódu, který integruje tlačítko pro zaplacení.
+
+```html
+<html>
+<body>
+  <?php
+    $userid = "TEST";
+    $password = "*****";
+    $patron = "1";
+    $returnUrl = "http://localhost/test/gopay";
+    $secretKey = "tajny_klic";
+    $hmac = hash_hmac('sha256', "$userid|$password|$patron|$returnUrl", $secretKey);
+  ?>
+  <form method="post" action="http://URL_vasi_kohy/cgi-bin/koha/svc/pay_api">
+    <input type="hidden" name="userid" value="<?= $userid ?>">
+    <input type="hidden" name="password" value="<?= $password ?>">
+    <input type="hidden" name="patron" value="<?= $patron ?>">
+    <input type="hidden" name="return_url" value="<?= $returnUrl ?>">
+    <input type="hidden" name="hmac" value="<?= $hmac ?>">
+    <input type="submit" value="Zaplatit">
+  </form>
+</body>
+</html>
+```
