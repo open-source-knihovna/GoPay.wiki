@@ -13,4 +13,4 @@ Zásuvný modul 'GoPay' umožňuje uživatelům knihovny platit poplatky on-line
 * [Nastavení](https://github.com/open-source-knihovna/GoPay/wiki/Nastaven%C3%AD)
 * [Administrace účtu GoPay](https://github.com/open-source-knihovna/GoPay/wiki/Administrace-%C3%BA%C4%8Dtu-u-GoPay)
 * [Platba z pohledu uživatele](https://github.com/open-source-knihovna/GoPay/wiki/Platba-z-pohledu-u%C5%BEivatele)
-* [Evidence platev v db Kohy](https://github.com/open-source-knihovna/GoPay/wiki/Evidence-plateb-v-datab%C3%A1zi-Koha)
+* [Evidence plateb v db Kohy](https://github.com/open-source-knihovna/GoPay/wiki/Evidence-plateb-v-datab%C3%A1zi-Koha)
