@@ -1,4 +1,4 @@
-Každá zaplacená položka je v poli "note" uvedeno ID platby, pod kterým ji můžete dohledat také v evidenci GoPay.
+U každé zaplacené položky je v poli "note" uvedeno ID platby, pod kterým ji můžete dohledat také v evidenci platební brány GoPay.
 
 ![Ukazka zaznamenanych plateb](https://www.koha.cz/images/go_pay/gopay_seznam_plateb.png)
 
